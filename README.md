@@ -1,8 +1,25 @@
-### Google Cloud
+## Google Cloud Labs
+
+Notes and commands from Google Cloud labs: BigQuery ML, CI/CD, Cloud Endpoints and the Vertex AI PaLM API.
+
+- Project page: https://sairohitp.github.io/google-cloud/
+- All projects: https://sairohitp.github.io/portfolio/
+
+### Features
+
+- BigQuery ML and cloud architecture labs
+- CI/CD on Google Cloud
+- Cloud Endpoints and Vertex AI PaLM API quick starts
+
+### Tech stack
+
+Google Cloud CLI.
+
+### About this project
 
 This repo is a collection of code used for the completetion of labs for GCSJ and the Arcade season.
 
-### About Google loud
+#### About Google loud
 
 Google Cloud Platform (GCP) is a suite of cloud computing services provided by Google. Here are some key facts about Google Cloud and its capabilities:
 
@@ -37,3 +54,27 @@ Google Cloud Platform (GCP) is a suite of cloud computing services provided by G
     - GCP offers a set of developer tools, including Cloud Source Repositories for version control, Cloud Build for continuous integration and delivery (CI/CD), and Cloud Debugger for real-time debugging.
 
 These capabilities make Google Cloud a comprehensive and versatile cloud platform for businesses and developers looking to leverage cloud computing resources.
+
+### Run locally
+
+| Task | Command |
+|---|---|
+| Build the project page | `make site` |
+| Preview the project page | `make serve`, then visit http://localhost:8000 |
+| Run the tests | `make test` |
+| Run in Docker | `make docker`, then visit http://localhost:8080 |
+
+### Project structure
+
+| Path | Contents |
+|---|---|
+| `BigQuery-ML-Cloud-Architecture-and-Devops-Skills ` | Folder |
+| `CICD on Google Cloud ` | Folder |
+| `Cloud Endpoints: Qwik Start.md` | File |
+| `LICENSE` | License |
+| `README.md` | This file |
+| `Vertex AI PaLM API: Qwik Start.md` | File |
+
+### License
+
+See [LICENSE](LICENSE).

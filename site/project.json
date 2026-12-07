@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/google-cloud",
+  "branch": "main",
+  "title": "Google Cloud Labs",
+  "description": "Notes and commands from Google Cloud labs: BigQuery ML, CI/CD, Cloud Endpoints and the Vertex AI PaLM API.",
+  "accent": "#0c8599",
+  "app": null
+}
